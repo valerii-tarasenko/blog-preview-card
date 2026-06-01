@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f4d04e;
+  font-family: "Figtree", sans-serif;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 2px solid;
+  border-radius: 25px;
+  padding: 20px;
+  width: 385px;
+  box-shadow: 8px 8px 0px #000000;
+}
+
+@media (max-width: 430px) {
+  .card {
+    width: 330px;
+  }
+}
+
+.card__images {
+  width: 100%;
+  border-radius: 9px;
+  margin-bottom: 10px;
+}
+
+.card__tag {
+  background-color: #f4d04e;
+  width: 69px;
+  padding: 5px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.card__date {
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.card__title {
+  margin-bottom: 10px;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.5;
+  letter-spacing: 0px;
+}
+
+.card__description {
+  width: 90%;
+  margin-bottom: 15px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.card__author {
+  display: flex;
+  justify-content: start;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.card__author img {
+  width: 30px;
+}
+
+.card__author p {
+  padding: 5px 10px;
+}
